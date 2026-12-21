@@ -45,8 +45,8 @@ html, body, [class*="css"], .stApp, .stApp button, .stApp input, .stApp select, 
 .stApp, .stApp p, .stApp div, .stApp span, .stApp label, .stApp button, .stApp li, .stApp td, .stApp th,
 .stApp h1, .stApp h2, .stApp h3 {word-break:keep-all; overflow-wrap:break-word;}
 .block-container {padding-top: 2.2rem; padding-bottom: 2.5rem; padding-left:2.6rem; padding-right:2.6rem; max-width: 1900px;}
-h1 {font-size: 2.35rem !important; font-weight:800 !important; letter-spacing:-.03em; line-height:1.2 !important; padding:0 !important;}
-h2 {font-size: 1.55rem !important; font-weight:750 !important; letter-spacing:-.02em; line-height:1.3 !important; padding:0 0 .2rem !important;}
+h1 {font-size: 2.35rem !important; font-weight:800 !important; letter-spacing:-.03em; line-height:1.45 !important; padding:.2rem 0 0 !important;}
+h2 {font-size: 1.55rem !important; font-weight:750 !important; letter-spacing:-.02em; line-height:1.45 !important; padding:.1rem 0 .2rem !important;}
 h3 {font-size: 1.3rem !important; font-weight:700 !important;}
 [data-testid="stHeaderActionElements"], h1 a, h2 a, h3 a {display:none !important;}
 [data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {color:#526574 !important; font-size:1rem;}
@@ -60,7 +60,7 @@ h3 {font-size: 1.3rem !important; font-weight:700 !important;}
 [data-testid="stSidebar"] hr {margin:.6rem 0;}
 .side-title {font-size:1.5rem;font-weight:800;color:#182C3B;margin:0;letter-spacing:-.02em;}
 .side-cap {font-size:1rem;color:#526574;margin:.2rem 0 0;}
-.hourval {font-size:1.65rem;font-weight:800;color:#176B78;line-height:1.1;margin:.1rem 0 .3rem;}
+.hourval {font-size:1.65rem;font-weight:800;color:#176B78;line-height:1.4;margin:.1rem 0 .3rem;}
 [class*="st-key-step_"] button, [class*="st-key-jump_"] button {min-height:2.1rem !important; padding:.15rem .7rem !important;
   font-size:.95rem !important; border-radius:8px; border-color:#C9D5DE;}
 [class*="st-key-jump_"] button p {font-size:.88rem !important;}
@@ -77,7 +77,7 @@ background:#fff;border-radius:10px;padding:12px 14px;min-height:132px;}
 .signal-val {font-size:.95rem;color:#182C3B;overflow-wrap:break-word;}
 .kpi {border:1px solid #DDE5EB;background:#fff;border-radius:10px;padding:14px 16px;min-height:112px;}
 .kpi-name {font-size:1rem;font-weight:600;color:#526574;}
-.kpi-value {font-size:2rem;line-height:1.3;font-weight:750;margin:4px 0;overflow-wrap:break-word;}
+.kpi-value {font-size:2rem;line-height:1.45;font-weight:750;margin:4px 0;overflow-wrap:break-word;}
 .kpi-note {font-size:.94rem;color:#526574;overflow-wrap:break-word;}
 /* 현장 운전 모니터링 상단 KPI: 텍스트 길이와 관계없이 같은 높이로 고정 */
 .kpi-fixed {height:150px;min-height:150px;overflow:hidden;display:flex;flex-direction:column;}
@@ -90,7 +90,7 @@ background:#fff;border-radius:10px;padding:12px 14px;min-height:132px;}
 .group-label {font-size:.94rem;font-weight:750;color:#526574;padding:.55rem 0 .3rem;}
 .dot {width:11px;height:11px;border-radius:6px;display:inline-block;vertical-align:middle;margin-right:4px;}
 .legend-line {font-size:1rem;color:#526574;margin:.25rem 0 .1rem;}
-.big-num {font-size:1.9rem;font-weight:700;line-height:1.2;margin:.1rem 0 .5rem;}
+.big-num {font-size:1.9rem;font-weight:700;line-height:1.4;margin:.1rem 0 .5rem;}
 .klist-it {padding:9px 0;border-bottom:1px solid #E8EEF3;}
 .klist-it b {font-weight:650;font-size:1.05rem;}
 .klist-it span {float:right;font-weight:750;font-size:1.05rem;}
