@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#176B78"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#182C3B"
+font = "'Noto Sans KR', 'Malgun Gothic', sans-serif"
+headingFont = "'Noto Sans KR', 'Malgun Gothic', sans-serif"
+
+[client]
+toolbarMode = "viewer"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
