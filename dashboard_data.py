@@ -4,7 +4,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-DATA_DIR = Path(__file__).resolve().parent / "data"
+_HERE = Path(__file__).resolve().parent
+DATA_DIR = _HERE / "data" if (_HERE / "data").exists() else _HERE
 FILES = {
     "overview": "v2_overview.csv", "status": "v2_op_status.csv",
     "series": "v3_op_ts.csv", "online": "v6_online_long.csv",
